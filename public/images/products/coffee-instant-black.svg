@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F5EBE0"/>
+      <stop offset="100%" stop-color="#EAD8C5"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#g)"/>
+  <circle cx="300" cy="240" r="150" fill="#8B5E3C" opacity="0.14"/>
+  <rect x="190" y="125" width="220" height="260" rx="26" fill="#2B211E"/>
+  <rect x="210" y="185" width="180" height="120" rx="14" fill="#F5EBE0"/>
+  <circle cx="300" cy="245" r="36" fill="#8B5E3C"/>
+  <path d="M292 218 C278 238, 322 252, 308 272" stroke="#F5EBE0" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <text x="300" y="452" text-anchor="middle" font-family="sans-serif" font-size="30" font-weight="800" fill="#2B211E">ĐEN HÒA TAN</text>
+  <text x="300" y="492" text-anchor="middle" font-family="sans-serif" font-size="20" fill="#6D4C41">Sấy Thăng Hoa</text>
+  <text x="300" y="540" text-anchor="middle" font-family="sans-serif" font-size="14" font-weight="600" fill="#8B5E3C" letter-spacing="3">DRINKDRINK COFFEE</text>
+</svg>

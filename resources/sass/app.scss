@@ -1,0 +1,143 @@
+// Bảng màu DrinkDrink Coffee (SRS mục 4.2)
+$espresso: #3E2723;
+$caramel: #A1673B;
+$cream: #F5EBE0;
+$moss: #4F6F52;
+
+$primary: $espresso;
+$secondary: $caramel;
+$success: $moss;
+$light: #FAF6F2;
+$body-bg: #FFFFFF;
+$body-color: #2B1D19;
+$font-family-sans-serif: 'Be Vietnam Pro', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+@import 'bootstrap/scss/bootstrap';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+html, body {
+    font-family: $font-family-sans-serif;
+    color: $body-color;
+    background-color: $body-bg;
+    overflow-x: hidden;
+}
+
+.bg-espresso {
+    background-color: $espresso !important;
+}
+
+.bg-cream {
+    background-color: $cream !important;
+}
+
+.text-espresso {
+    color: $espresso !important;
+}
+
+.text-caramel {
+    color: $caramel !important;
+}
+
+.btn-caramel {
+    background-color: $caramel;
+    border-color: $caramel;
+    color: #fff;
+    &:hover, &:focus {
+        background-color: #8a552e;
+        border-color: #8a552e;
+        color: #fff;
+    }
+}
+
+.product-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid #ede4db;
+    &:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 10px 24px rgba(62, 39, 35, 0.1);
+    }
+}
+
+.product-img-square {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    object-fit: cover;
+    background-color: $cream;
+}
+
+.search-suggest-dropdown {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 1050;
+    background: #fff;
+    border: 1px solid #e2d6ca;
+    border-radius: 0.5rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    overflow: hidden;
+}
+
+.admin-sidebar {
+    width: 100%;
+    background-color: $espresso;
+    color: #fff;
+
+    @media (min-width: 992px) {
+        width: 260px;
+        min-height: 100vh;
+    }
+
+    .nav-link {
+        color: rgba(255, 255, 255, 0.8);
+        border-radius: 0.5rem;
+        padding: 0.55rem 0.9rem;
+        margin-bottom: 0.25rem;
+        &:hover, &.active {
+            background-color: rgba(161, 103, 59, 0.35);
+            color: #fff;
+        }
+    }
+}
+
+.banner-carousel-img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+
+    @media (min-width: 576px) {
+        height: 270px;
+    }
+
+    @media (min-width: 992px) {
+        height: 400px;
+    }
+}
+
+.search-form-nav {
+    width: 100%;
+
+    @media (min-width: 992px) {
+        width: auto;
+        min-width: 240px;
+    }
+}
+
+.table-responsive {
+    -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 575.98px) {
+    .product-card .card-body {
+        padding: 0.75rem;
+    }
+    .product-card .card-title {
+        font-size: 0.9rem;
+    }
+}
+
+@media print {
+    .no-print {
+        display: none !important;
+    }
+}

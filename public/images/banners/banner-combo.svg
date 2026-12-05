@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460">
+  <defs>
+    <linearGradient id="b3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2D1B18"/>
+      <stop offset="100%" stop-color="#4F6F52"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="460" fill="url(#b3)"/>
+  <rect x="840" y="120" width="260" height="220" rx="20" fill="#F5EBE0" opacity="0.95"/>
+  <rect x="840" y="195" width="260" height="32" fill="#A1673B"/>
+  <rect x="954" y="120" width="32" height="220" fill="#A1673B"/>
+  <text x="72" y="152" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="600" fill="#F5EBE0">BỘ SƯU TẬP QUÀ TẶNG</text>
+  <text x="72" y="220" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="46" font-weight="700" fill="#FFFFFF">Combo Cà Phê &amp; Phin Khắc</text>
+  <text x="72" y="275" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="22" font-weight="400" fill="#F5EBE0">Quà biếu sang trọng • Tiết kiệm đến 15% khi đặt theo bộ</text>
+</svg>
